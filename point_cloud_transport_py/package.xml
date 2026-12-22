@@ -5,8 +5,6 @@
 
   <description>Python API for point_cloud_transport</description>
 
-  <author>Alejandro Hernandez Cordero</author>
-
   <maintainer email="alejandro@openrobotics.org">Alejandro Hernández</maintainer>
   <maintainer email="john.dangelo@tailos.com">John D'Angelo</maintainer>
 
@@ -14,6 +12,8 @@
 
   <url type="repository">https://github.com/ros-perception/point_cloud_transport</url>
   <url type="bugtracker">https://github.com/ros-perception/point_cloud_transport/issues</url>
+
+  <author>Alejandro Hernandez Cordero</author>
 
   <buildtool_depend>ament_cmake</buildtool_depend>
   <buildtool_depend>ament_cmake_ros</buildtool_depend>
@@ -25,6 +25,7 @@
 
   <depend>point_cloud_transport</depend>
   <depend>pluginlib</depend>
+  <depend>rcl</depend>
   <depend>rclcpp</depend>
   <depend>sensor_msgs</depend>
 
